@@ -1,0 +1,16 @@
+[
+    {
+        "source": "scanned_policy.pdf",
+        "page": 1,
+        "method": "OCR",
+        "text": "Leave Policy Employees can apply for casual leave, sick leave and earned leave. Leave requests should be submitted to the reporting manager for approval. Employees should inform their manager before taking leave.",
+        "time": 36.0866
+    },
+    {
+        "source": "scanned_policy.pdf",
+        "page": 2,
+        "method": "OCR",
+        "text": "Attendance Policy Employees must mark their attendance every working day: Late arrivals should be informed to the reporting manager. Employees are expected to follow the company's working hours.",
+        "time": 24.8231
+    }
+]
