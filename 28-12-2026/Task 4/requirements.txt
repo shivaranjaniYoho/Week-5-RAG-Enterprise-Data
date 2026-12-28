@@ -1,0 +1,7 @@
+pymupdf
+python-docx
+pandas
+openpyxl
+beautifulsoup4
+requests
+python-pptx

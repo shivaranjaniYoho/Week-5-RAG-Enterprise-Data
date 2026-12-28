@@ -1,0 +1,182 @@
+{
+    "company_policy.pdf": [
+        {
+            "text": "Company Policy\nThis document explains the general policies followed by ABC Technologies. All employees should\nread and follow these guidelines.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 1"
+        },
+        {
+            "text": "Introduction\nABC Technologies provides software services to customers. Employees are expected to maintain\nprofessional behaviour and follow company rules.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 2"
+        },
+        {
+            "text": "Leave Policy\nEmployees can apply for casual leave, sick leave and earned leave. Leave requests should be\nsubmitted to the reporting manager for approval.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 3"
+        },
+        {
+            "text": "Working Hours\nThe normal working hours are from 9 AM to 6 PM. Employees should complete their daily work and\nfollow the attendance rules.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 4"
+        },
+        {
+            "text": "Attendance\nEmployees must mark their attendance every working day. Late arrivals should be informed to the\nreporting manager.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 5"
+        },
+        {
+            "text": "Work From Home\nEmployees can request work from home with manager approval. They should remain available\nduring working hours.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 6"
+        },
+        {
+            "text": "Code of Conduct\nEmployees should communicate respectfully with colleagues and customers. Company information\nmust be handled carefully.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 7"
+        },
+        {
+            "text": "Salary Policy\nSalary is paid every month. Employees can contact the HR department if they have questions about\nsalary details.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 8"
+        },
+        {
+            "text": "Performance Review\nEmployee performance is reviewed periodically. Managers provide feedback and discuss\nimprovement opportunities.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 9"
+        },
+        {
+            "text": "Training Policy\nEmployees are encouraged to attend training sessions and improve their technical and\ncommunication skills.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 10"
+        },
+        {
+            "text": "Security Policy\nEmployees should use strong passwords and avoid sharing confidential company information with\nothers.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 11"
+        },
+        {
+            "text": "Conclusion\nAll employees are responsible for understanding and following the company policies. Contact HR\nfor further clarification.",
+            "source": "company_policy.pdf",
+            "page_or_section": "Page 12"
+        }
+    ],
+    "employee_data.docx": [
+        {
+            "text": "Employee Information",
+            "source": "employee_data.docx",
+            "page_or_section": "Paragraph 1"
+        },
+        {
+            "text": "This document contains employee details.",
+            "source": "employee_data.docx",
+            "page_or_section": "Paragraph 2"
+        },
+        {
+            "text": "Employee Records",
+            "source": "employee_data.docx",
+            "page_or_section": "Paragraph 3"
+        },
+        {
+            "text": "The following table contains employee information.",
+            "source": "employee_data.docx",
+            "page_or_section": "Paragraph 4"
+        },
+        {
+            "text": "Leave Information",
+            "source": "employee_data.docx",
+            "page_or_section": "Paragraph 5"
+        },
+        {
+            "text": "Employee, Department, Salary",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 1, Row 1"
+        },
+        {
+            "text": "Arun, Sales, 30000",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 1, Row 2"
+        },
+        {
+            "text": "Priya, HR, 35000",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 1, Row 3"
+        },
+        {
+            "text": "Kumar, IT, 40000",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 1, Row 4"
+        },
+        {
+            "text": "Employee, Leave Type, Days",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 2, Row 1"
+        },
+        {
+            "text": "Arun, Casual Leave, 2",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 2, Row 2"
+        },
+        {
+            "text": "Priya, Sick Leave, 3",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 2, Row 3"
+        },
+        {
+            "text": "Kumar, Earned Leave, 5",
+            "source": "employee_data.docx",
+            "page_or_section": "Table 2, Row 4"
+        }
+    ],
+    "employee_data.xlsx": [
+        {
+            "text": "Employee: Arun, Department: Sales, Salary: 30000, Age: 25, Location: Chennai",
+            "source": "employee_data.xlsx",
+            "page_or_section": "Sheet Employees, Row 1"
+        },
+        {
+            "text": "Employee: Priya, Department: HR, Salary: 35000, Age: 28, Location: Mumbai",
+            "source": "employee_data.xlsx",
+            "page_or_section": "Sheet Employees, Row 2"
+        },
+        {
+            "text": "Employee: Kumar, Department: IT, Salary: 40000, Age: 30, Location: Bangalore",
+            "source": "employee_data.xlsx",
+            "page_or_section": "Sheet Employees, Row 3"
+        },
+        {
+            "text": "Employee: Arun, Leave Type: Casual Leave, Days: 2, Status: Approved",
+            "source": "employee_data.xlsx",
+            "page_or_section": "Sheet Leaves, Row 1"
+        },
+        {
+            "text": "Employee: Priya, Leave Type: Sick Leave, Days: 3, Status: Pending",
+            "source": "employee_data.xlsx",
+            "page_or_section": "Sheet Leaves, Row 2"
+        },
+        {
+            "text": "Employee: Kumar, Leave Type: Earned Leave, Days: 5, Status: Approved",
+            "source": "employee_data.xlsx",
+            "page_or_section": "Sheet Leaves, Row 3"
+        }
+    ],
+    "python_about.html": [
+        {
+            "text": "About Python™ | Python.org\nNotice:\nThis page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets.\nGetting Started\nPython can be easy to pick up whether you're a first time programmer or you're experienced with other languages. The following pages are a useful first step to get on your way writing programs with Python!\nBeginner's Guide, Programmers\nBeginner's Guide, Non-Programmers\nBeginner's Guide, Download & Installation\nCode sample and snippets for Beginners\nFriendly & Easy to Learn\nThe community hosts conferences and meetups, collaborates on code, and much more. Python's documentation will help you along the way, and the mailing lists will keep you in touch.\nConferences and Workshops\nPython Documentation\nMailing Lists\nand\nIRC channels\nApplications\nThe\nPython Package Index (PyPI)\nhosts thousands of third-party modules for Python. Both Python's standard library and the community-contributed modules allow for endless possibilities.\nWeb and Internet Development\nDatabase Access\nDesktop GUIs\nScientific & Numeric\nEducation\nNetwork Programming\nSoftware & Game Development\nOpen-source\nPython is developed under an OSI-approved open source license, making it freely usable and distributable, even for commercial use. Python's license is administered by the\nPython Software Foundation\n.\nLearn more about the license\nPython license on OSI\nLearn more about the Foundation\nCan’t find what you’re looking for?\nTry our comprehensive Help section\nLatest News\nMore news\n2026-\n12-27\nModernising speed.python.org\n2026-\n12-15\nPython 3.16.0 alpha 3 is now available\n2026-\n12-14\nStable ABI for Free-Threaded Builds\n2026-\n12-08\nPython 3.15.3 and 3.14.11 are out\n2026-\n12-01\nPSF Grants Program Funding Round: May 1 - September 30, 2027\nUpcoming Events\nMore\n2027-\n01-14\nPython Leiden User Group\n2027-\n01-16\nDjango Girls Quelimane\n2027-\n01-22\nPyCon CI 2027\n2027-\n02-12\nPyLadies Rivers In-Person Python Workshop\n2027-\n02-18\nGreen Reliable Software Budapest - Python: When a Hobby Became an Industry\n>>>\nPython Software Foundation\nThe mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers.\nLearn more\nBecome a Member\nDonate to the PSF",
+            "source": "python_about.html",
+            "page_or_section": "HTML Page"
+        }
+    ],
+    "sample_presentation.pptx": [
+        {
+            "text": "Employee Training\nWelcome to ABC Technologies.",
+            "source": "sample_presentation.pptx",
+            "page_or_section": "Slide 1"
+        },
+        {
+            "text": "Company Policy\nEmployees should follow company policies.",
+            "source": "sample_presentation.pptx",
+            "page_or_section": "Slide 2"
+        }
+    ]
+}
