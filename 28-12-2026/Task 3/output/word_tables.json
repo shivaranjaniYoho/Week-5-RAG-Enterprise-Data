@@ -1,0 +1,36 @@
+[
+    [
+        {
+            "Employee": "Arun",
+            "Department": "Sales",
+            "Salary": "30000"
+        },
+        {
+            "Employee": "Priya",
+            "Department": "HR",
+            "Salary": "35000"
+        },
+        {
+            "Employee": "Kumar",
+            "Department": "IT",
+            "Salary": "40000"
+        }
+    ],
+    [
+        {
+            "Employee": "Arun",
+            "Leave Type": "Casual Leave",
+            "Days": "2"
+        },
+        {
+            "Employee": "Priya",
+            "Leave Type": "Sick Leave",
+            "Days": "3"
+        },
+        {
+            "Employee": "Kumar",
+            "Leave Type": "Earned Leave",
+            "Days": "5"
+        }
+    ]
+]
