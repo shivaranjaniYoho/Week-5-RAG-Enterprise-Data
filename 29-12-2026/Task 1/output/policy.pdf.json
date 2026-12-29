@@ -1,0 +1,22 @@
+[
+    {
+        "chunk_id": 1,
+        "text": "Company Policy Employees must follow company rules. Office hours are from 9 AM to 6 PM.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "Company Policy",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "Company Policy Employees must follow company rules. Office hours are from 9 AM to 6 PM.",
+        "metadata": {
+            "source": "policy.pdf",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-12-29"
+        }
+    }
+]

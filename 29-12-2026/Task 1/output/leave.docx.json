@@ -1,0 +1,102 @@
+[
+    {
+        "chunk_id": 1,
+        "text": "Employees can apply for casual leave.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "Employees can apply for casual leave.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 2,
+        "text": "Leave approval must be obtained from the manager.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "Leave approval must be obtained from the manager.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 3,
+        "text": "Sick leave requires proper information.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "Sick leave requires proper information.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 4,
+        "text": "Employees can also apply for emergency leave with manager approval.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "Employees can also apply for emergency leave with manager approval.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 5,
+        "text": "Employees can also apply for emergency leave with manager approval.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "Leave Policy",
+            "creation_date": "2026-12-29"
+        }
+    },
+    {
+        "chunk_id": 1,
+        "text": "Employees can also apply for emergency leave with manager approval.",
+        "metadata": {
+            "source": "leave.docx",
+            "page": 1,
+            "section_heading": "General",
+            "creation_date": "2026-12-29"
+        }
+    }
+]
