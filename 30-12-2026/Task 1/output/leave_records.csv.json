@@ -1,0 +1,1892 @@
+[
+    {
+        "text": "leave_id: 1, employee_id: 1, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 1,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 2, employee_id: 2, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 2,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 3, employee_id: 3, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 3,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 4, employee_id: 4, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 4,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 5, employee_id: 5, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 5,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 6, employee_id: 6, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 6,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 7, employee_id: 7, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 7,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 8, employee_id: 8, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 8,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 9, employee_id: 9, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 9,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 10, employee_id: 10, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 10,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 11, employee_id: 11, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 11,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 12, employee_id: 12, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 12,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 13, employee_id: 13, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 13,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 14, employee_id: 14, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 14,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 15, employee_id: 15, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 15,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 16, employee_id: 16, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 16,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 17, employee_id: 17, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 17,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 18, employee_id: 18, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 18,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 19, employee_id: 19, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 19,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 20, employee_id: 20, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 20,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 21, employee_id: 21, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 21,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 22, employee_id: 22, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 22,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 23, employee_id: 23, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 23,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 24, employee_id: 24, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 24,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 25, employee_id: 25, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 25,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 26, employee_id: 26, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 26,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 27, employee_id: 27, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 27,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 28, employee_id: 28, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 28,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 29, employee_id: 29, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 29,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 30, employee_id: 30, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 30,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 31, employee_id: 31, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 31,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 32, employee_id: 32, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 32,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 33, employee_id: 33, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 33,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 34, employee_id: 34, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 34,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 35, employee_id: 35, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 35,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 36, employee_id: 36, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 36,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 37, employee_id: 37, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 37,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 38, employee_id: 38, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 38,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 39, employee_id: 39, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 39,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 40, employee_id: 40, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 40,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 41, employee_id: 41, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 41,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 42, employee_id: 42, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 42,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 43, employee_id: 43, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 43,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 44, employee_id: 44, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 44,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 45, employee_id: 45, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 45,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 46, employee_id: 46, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 46,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 47, employee_id: 47, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 47,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 48, employee_id: 48, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 48,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 49, employee_id: 49, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 49,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 50, employee_id: 50, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 50,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 51, employee_id: 51, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 51,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 52, employee_id: 52, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 52,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 53, employee_id: 53, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 53,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 54, employee_id: 54, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 54,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 55, employee_id: 55, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 55,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 56, employee_id: 56, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 56,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 57, employee_id: 57, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 57,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 58, employee_id: 58, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 58,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 59, employee_id: 59, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 59,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 60, employee_id: 60, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 60,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 61, employee_id: 61, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 61,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 62, employee_id: 62, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 62,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 63, employee_id: 63, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 63,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 64, employee_id: 64, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 64,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 65, employee_id: 65, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 65,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 66, employee_id: 66, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 66,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 67, employee_id: 67, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 67,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 68, employee_id: 68, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 68,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 69, employee_id: 69, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 69,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 70, employee_id: 70, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 70,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 71, employee_id: 71, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 71,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 72, employee_id: 72, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 72,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 73, employee_id: 73, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 73,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 74, employee_id: 74, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 74,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 75, employee_id: 75, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 75,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 76, employee_id: 76, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 76,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 77, employee_id: 77, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 77,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 78, employee_id: 78, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 78,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 79, employee_id: 79, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 79,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 80, employee_id: 80, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 80,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 81, employee_id: 81, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 81,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 82, employee_id: 82, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 82,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 83, employee_id: 83, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 83,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 84, employee_id: 84, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 84,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 85, employee_id: 85, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 85,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 86, employee_id: 86, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 86,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 87, employee_id: 87, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 87,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 88, employee_id: 88, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 88,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 89, employee_id: 89, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 89,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 90, employee_id: 90, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 90,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 91, employee_id: 91, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 91,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 92, employee_id: 92, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 92,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 93, employee_id: 93, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 93,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 94, employee_id: 94, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 94,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 95, employee_id: 95, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 95,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 96, employee_id: 96, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 96,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 97, employee_id: 97, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 97,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 98, employee_id: 98, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 98,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 99, employee_id: 99, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 99,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 100, employee_id: 100, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 100,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 101, employee_id: 101, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 101,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 102, employee_id: 102, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 102,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 103, employee_id: 103, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 103,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 104, employee_id: 104, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 104,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 105, employee_id: 105, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 105,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 106, employee_id: 106, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 106,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 107, employee_id: 107, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 107,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 108, employee_id: 108, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 108,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 109, employee_id: 109, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 109,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 110, employee_id: 110, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 110,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 111, employee_id: 111, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 111,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 112, employee_id: 112, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 112,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 113, employee_id: 113, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 113,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 114, employee_id: 114, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 114,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 115, employee_id: 115, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 115,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 116, employee_id: 116, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 116,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 117, employee_id: 117, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 117,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 118, employee_id: 118, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 118,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 119, employee_id: 119, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 119,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 120, employee_id: 120, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 120,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 121, employee_id: 121, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 121,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 122, employee_id: 122, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 122,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 123, employee_id: 123, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 123,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 124, employee_id: 124, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 124,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 125, employee_id: 125, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 125,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 126, employee_id: 126, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 126,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 127, employee_id: 127, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 127,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 128, employee_id: 128, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 128,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 129, employee_id: 129, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 129,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 130, employee_id: 130, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 130,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 131, employee_id: 131, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 131,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 132, employee_id: 132, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 132,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 133, employee_id: 133, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 133,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 134, employee_id: 134, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 134,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 135, employee_id: 135, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 135,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 136, employee_id: 136, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 136,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 137, employee_id: 137, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 137,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 138, employee_id: 138, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 138,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 139, employee_id: 139, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 139,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 140, employee_id: 140, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 140,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 141, employee_id: 141, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 141,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 142, employee_id: 142, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 142,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 143, employee_id: 143, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 143,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 144, employee_id: 144, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 144,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 145, employee_id: 145, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 145,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 146, employee_id: 146, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 146,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 147, employee_id: 147, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 147,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 148, employee_id: 148, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 148,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 149, employee_id: 149, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 149,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 150, employee_id: 150, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 150,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 151, employee_id: 151, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 151,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 152, employee_id: 152, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 152,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 153, employee_id: 153, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 153,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 154, employee_id: 154, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 154,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 155, employee_id: 155, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 155,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 156, employee_id: 156, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 156,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 157, employee_id: 157, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 157,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 158, employee_id: 158, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 158,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 159, employee_id: 159, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 159,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 160, employee_id: 160, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 160,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 161, employee_id: 161, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 161,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 162, employee_id: 162, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 162,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 163, employee_id: 163, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 163,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 164, employee_id: 164, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 164,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 165, employee_id: 165, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 165,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 166, employee_id: 166, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 166,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 167, employee_id: 167, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 167,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 168, employee_id: 168, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 168,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 169, employee_id: 169, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 169,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 170, employee_id: 170, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 170,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 171, employee_id: 171, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 171,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 172, employee_id: 172, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 172,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 173, employee_id: 173, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 173,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 174, employee_id: 174, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 174,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 175, employee_id: 175, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 175,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 176, employee_id: 176, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 176,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 177, employee_id: 177, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 177,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 178, employee_id: 178, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 178,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 179, employee_id: 179, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 179,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 180, employee_id: 180, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 180,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 181, employee_id: 181, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 181,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 182, employee_id: 182, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 182,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 183, employee_id: 183, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 183,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 184, employee_id: 184, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 184,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 185, employee_id: 185, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 185,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 186, employee_id: 186, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 186,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 187, employee_id: 187, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 187,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 188, employee_id: 188, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 188,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 189, employee_id: 189, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 189,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 190, employee_id: 190, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 190,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 191, employee_id: 191, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 191,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 192, employee_id: 192, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 192,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 193, employee_id: 193, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 193,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 194, employee_id: 194, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 194,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 195, employee_id: 195, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 195,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 196, employee_id: 196, leave_type: Annual Leave, days: 2, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 196,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 197, employee_id: 197, leave_type: Annual Leave, days: 3, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 197,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 198, employee_id: 198, leave_type: Annual Leave, days: 4, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 198,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 199, employee_id: 199, leave_type: Annual Leave, days: 5, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 199,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 200, employee_id: 200, leave_type: Annual Leave, days: 1, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 200,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 201, employee_id: 201, leave_type: Annual Leave, days: 2, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 201,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 202, employee_id: 202, leave_type: Annual Leave, days: 3, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 202,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 203, employee_id: 203, leave_type: Annual Leave, days: 4, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 203,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 204, employee_id: 204, leave_type: Annual Leave, days: 5, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 204,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 205, employee_id: 205, leave_type: Annual Leave, days: 1, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 205,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 206, employee_id: 206, leave_type: Annual Leave, days: 2, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 206,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 207, employee_id: 207, leave_type: Annual Leave, days: 3, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 207,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 208, employee_id: 208, leave_type: Annual Leave, days: 4, status: Pending",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 208,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 209, employee_id: 209, leave_type: Annual Leave, days: 5, status: Rejected",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 209,
+            "creation_date": "2026-12-31"
+        }
+    },
+    {
+        "text": "leave_id: 210, employee_id: 210, leave_type: Annual Leave, days: 1, status: Approved",
+        "metadata": {
+            "source": "leave_records.csv",
+            "file_type": "CSV",
+            "row": 210,
+            "creation_date": "2026-12-31"
+        }
+    }
+]

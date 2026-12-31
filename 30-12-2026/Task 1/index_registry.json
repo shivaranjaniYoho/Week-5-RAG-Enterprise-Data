@@ -1,0 +1,37 @@
+{
+    "company_policy.pdf": {
+        "hash": "d5817f0e6d7bb297a70e8e63ddd03de74607679ae820a86e505a0ba2679f9094",
+        "file_name": "company_policy.pdf",
+        "file_type": ".pdf",
+        "chunks": 60,
+        "last_synced_at": "2026-12-31 21:27:07"
+    },
+    "employees.csv": {
+        "hash": "eaa9ffc2f516baf8331c5bdaf11b2975de6e53e16dae601790a58761e3d52fc1",
+        "file_name": "employees.csv",
+        "file_type": ".csv",
+        "chunks": 210,
+        "last_synced_at": "2026-12-31 21:27:07"
+    },
+    "hr_policy.pdf": {
+        "hash": "221b9e881e21ccb0587e6ec2aa5902b96ff0abc749c88c2ac36ebaa163c60b92",
+        "file_name": "hr_policy.pdf",
+        "file_type": ".pdf",
+        "chunks": 60,
+        "last_synced_at": "2026-12-31 21:27:07"
+    },
+    "leave_policy.pdf": {
+        "hash": "24b9d03f88f6c5079b9045d9df6e85ae4377605f133ea489a892faba2d2290ee",
+        "file_name": "leave_policy.pdf",
+        "file_type": ".pdf",
+        "chunks": 60,
+        "last_synced_at": "2026-12-31 21:27:07"
+    },
+    "leave_records.csv": {
+        "hash": "b0d533c68f4248c678288bb6529cc578ee6814dfa3c52975a032ea7a9c47547a",
+        "file_name": "leave_records.csv",
+        "file_type": ".csv",
+        "chunks": 210,
+        "last_synced_at": "2026-12-31 21:27:07"
+    }
+}

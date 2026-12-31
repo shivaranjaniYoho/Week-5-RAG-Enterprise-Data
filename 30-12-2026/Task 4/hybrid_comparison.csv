@@ -1,0 +1,11 @@
+Question,BM25,Vector,Hybrid
+What does company policy say about workplace safety?,Y,Y,Y
+Which HR rules describe professional behaviour?,Y,Y,Y
+How can employees apply for annual leave?,Y,Y,Y
+Find employee_id 1 in Chennai,Y,N,Y
+What is the leave status for employee_id 1?,N,N,N
+Find the exact employee name Employee_1,Y,Y,Y
+Find policy code HR-204,N,N,N
+Where can staff request time off?,Y,N,Y
+What rules should staff follow to keep the workplace secure?,Y,Y,Y
+Find the record with leave_id 1,Y,Y,Y
